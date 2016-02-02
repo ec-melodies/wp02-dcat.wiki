@@ -9,7 +9,7 @@ Bad practices:
 
 Problems:
 - what if partitioning into subdatasets happens on a dimension that cannot be expressed with standard spatial/temporal metadata
-  -> how would clients / catalogs be able to organize that?
+  - how would clients / catalogs be able to organize that?
 
 # Scenario 1: Daily gridded global temperature "glotemp" (daily static netcdf files)
 ## Data
@@ -129,12 +129,12 @@ Problems:
 ## Recommendation
 ### DCAT structure
 - have one root DCAT dataset with one child per day with one child per country with one child per city
--> PROBLEM: this would create too many DCAT datasets per day (~2 million)
+- PROBLEM: this would create too many DCAT datasets per day (~2 million)
   - (there is some overlap between a data API supporting subsetting and a bunch of connected DCAT datasets)
   - could be solved with "parametric"/"dynamic" datasets, but such a thing doesn't exist yet
   - Solution: have only a root dataset without children and point only to sparql and the summary website
-   -> TODO: Is that the best we can do?
-   -> how would the daily RDF dumps be referenced then?
+   - TODO: Is that the best we can do?
+   - how would the daily RDF dumps be referenced then?
 
 
 # Scenario 5: Yearly land cover UK "lc" (static netcdf files + data API)
@@ -185,4 +185,4 @@ Problems:
 
 # Scenario 7: NL tree information (RDF/SPARQL, single-tree websites (by ID? +region?))
 ## Data
-- 
+- TODO
