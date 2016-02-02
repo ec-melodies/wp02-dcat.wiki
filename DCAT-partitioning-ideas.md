@@ -6,7 +6,7 @@ Bad practices:
 - attach several subsetted files directly to the main DCAT dataset
 
 Problems:
-- what if partitioning into subdatasets happens on a dimension that cannot be express with spatial/temporal metadata
+- what if partitioning into subdatasets happens on a dimension that cannot be expressed with standard spatial/temporal metadata
   -> how would clients / catalogs be able to organize that?
 
 # Scenario 1: Daily gridded global temperature "glotemp" (daily static netcdf files)
