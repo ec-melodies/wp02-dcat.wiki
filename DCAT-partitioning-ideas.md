@@ -28,6 +28,7 @@ Problems:
   - distributions: netcdf; optional: preview image (link to WMS image)
   - link to root dataset via dct:isPartOf
   - correct temporal extent metadata
+
 ### Notes
 - it is important to include temporal metadata (GeoDCAT-AP) so that machine clients can find the right subdataset
 - /glotemp/YYYY-MM-DD does not resolve to anything, it is just an identifier
@@ -69,6 +70,7 @@ Problems:
   - distributions: netcdf (via WCS); other formats offered by WCS; optional: preview image (link to WMS image)
   - link to root dataset via dct:isPartOf
   - correct temporal extent metadata
+
 ### Notes
 - the same notes as for scenario 1 apply
 
@@ -100,6 +102,7 @@ Problems:
   - distributions: netcdf; optional: preview image (link to WMS image)
   - link to daily global dataset (/glotemp3/YYYY-MM-DD) via dct:isPartOf
   - correct spatial and temporal extent metadata
+
 ### Notes
 - the same notes as for scenario 1 apply
 - it is important to include spatial *and* temporal metadata (GeoDCAT-AP) so that machine clients can find the right subdataset
@@ -151,6 +154,7 @@ Problems:
   - distributions: netcdf
   - link to root dataset via dct:isPartOf
   - correct temporal extent metadata
+
 ### Notes
 - the same notes as for scenario 1 apply
 
@@ -171,6 +175,7 @@ Problems:
   - URI: /soil
   - link to summary website (foaf:homepage), here identical to dataset URI (not required though)
   - distributions: SPARQL and entrypoint to REST API: /soil/sites
+
 ### Notes
 - it probably doesn't make much sense here to expose all sites as subdatasets since
   there is no additional data that could be referenced here (REST API is already fully discoverable at the root)
