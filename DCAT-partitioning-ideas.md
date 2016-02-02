@@ -2,8 +2,11 @@ Concepts:
 - dct:hasPart for non-overlapping hierarchical data
 - dct:source ? is this useful for subsets at all?
 
+Principles:
+- make all available data of a dataset machine-accessible via at least one path (machines are smart and are assumed to be able to navigate through APIs)
+
 Bad practices:
-- attach several subsetted files directly to the main DCAT dataset
+- attach several subsetted files directly to the main DCAT dataset (each distribution must contain the whole dataset)
 
 Problems:
 - what if partitioning into subdatasets happens on a dimension that cannot be expressed with standard spatial/temporal metadata
