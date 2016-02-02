@@ -1,6 +1,5 @@
 Concepts:
 - dct:hasPart for non-overlapping hierarchical data
-- dct:source ? is this useful for subsets at all?
 
 Principles:
 - make all available data of a dataset machine-accessible via at least one path (machines are smart and are assumed to be able to navigate through APIs)
