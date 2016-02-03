@@ -40,7 +40,7 @@ Problems:
 - the RDF file should be exposed at /glotemp via:
   - content negotiation (302 redirect) and/or
   - Link (rel=alternate) header and/or
-  - in HTML summary page via <link rel="alternate"..>
+  - in HTML summary page via `<link rel="alternate"..>`
 - if the RDF file is not exposed, then this is fine too, as long as it is directly ingested in some bigger catalog elsewhere (in which case the RDF file URL is known anyway) which allows RDF access (!)
 - depending on the total data time span, a hierarchical child dataset structure may be used instead:
   - /glotemp/YYYY -> /glotemp/YYYY/MM -> /glotemp/YYYY/MM/DD
@@ -81,7 +81,7 @@ Problems:
 ## Data
 - 1 WMS endpoint with 1 layer with time dimension: /glotemp3/wms
 - daily global netcdf files: /glotemp3/data/global/YYYY-MM-DD.nc
-- daily country-subsetted netcdf files: /glotemp3/data/<country>/YYYY-MM-DD.nc, e.g. /glotemp3/data/de/2016-01-01.nc
+- daily country-subsetted netcdf files: /glotemp3/data/COUNTRY/YYYY-MM-DD.nc, e.g. /glotemp3/data/de/2016-01-01.nc
   - Note that the set of daily country files do not equal the full daily dataset
 - summary website (/glotemp3) linking to netcdf files with preview images from WMS
 
@@ -100,7 +100,7 @@ Problems:
   - correct spatial and temporal extent metadata
   - child datasets (daily country) linked via dct:hasPart
 - daily country:
-  - URI: /glotemp3/YYYY-MM-DD/<country_code>
+  - URI: /glotemp3/YYYY-MM-DD/COUNTRY
   - distributions: netcdf; optional: preview image (link to WMS image)
   - link to daily global dataset (/glotemp3/YYYY-MM-DD) via dct:isPartOf
   - correct spatial and temporal extent metadata
@@ -118,12 +118,12 @@ Problems:
 ## Data
 - hourly historic city-level RDF data in a sparql endpoint: /weather/sparql
   - filtering by country is possible
-- daily html for countries and cities: /weather/YYYY-MM-DD/<country>.html and /weather/YYYY-MM-DD/<country>/<city>.html
+- daily html for countries and cities: /weather/YYYY-MM-DD/COUNTRY.html and /weather/YYYY-MM-DD/COUNTRY/CITY.html
   - each site has a date picker to go to the other dates
-- daily RDF for countries and cities: /weather/YYYY-MM-DD/<country>.jsonld and /weather/YYYY-MM-DD/<country>/<city>.jsonld
-- content negotiation at /weather/YYYY-MM-DD/<country> and /weather/YYYY-MM-DD/<country>/<city> (302 redirect)
-- redirect from /weather/latest/<country> to latest available /weather/YYYY-MM-DD/<country>
-- redirect from /weather/latest/<country>/<city> to latest available /weather/YYYY-MM-DD/<country>/<city>
+- daily RDF for countries and cities: /weather/YYYY-MM-DD/COUNTRY.jsonld and /weather/YYYY-MM-DD/COUNTRY/CITY.jsonld
+- content negotiation at /weather/YYYY-MM-DD/COUNTRY and /weather/YYYY-MM-DD/COUNTRY/CITY (302 redirect)
+- redirect from /weather/latest/COUNTRY to latest available /weather/YYYY-MM-DD/COUNTRY
+- redirect from /weather/latest/COUNTRY/CITY to latest available /weather/YYYY-MM-DD/COUNTRY/CITY
 - summary website (/weather) providing a country and city search
 
 ## Recommendation
@@ -164,10 +164,10 @@ Problems:
 ## Data
 - REST API (JSON + HTML):
   - /soil/sites
-  - /soil/sites/<siteid>
-  - /soil/sites/<siteid>/tubes
-  - /soil/sites/<siteid>/tubes/<tubeid>
-  - /soil/sites/<siteid>/tubes/<tubeid>/YYYY-MM-DD (measurement data, not every day)
+  - /soil/sites/SITE
+  - /soil/sites/SITE/tubes
+  - /soil/sites/SITE/tubes/TUBE
+  - /soil/sites/SITE/tubes/TUBE/YYYY-MM-DD (measurement data, not every day)
 - SPARQL endpoint: /soil/sparql
 - summary website (/soil) that links to the REST API
 
